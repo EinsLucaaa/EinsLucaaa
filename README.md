@@ -1,7 +1,6 @@
 <img src="https://raw.githubusercontent.com/BEPb/BEPb/5c63fa170d1cbbb0b1974f05a3dbe6aca3f5b7f3/assets/Bottom_up.svg" width="100%" />
 <h1 align="center">Hi 👋, I'm Luca</h1>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=EinsLucaaa&theme=discord" alt="EinsLucaaa" /></a> </p>
 
 - 🔭 I’m currently working on [Berufskolleg-Geldern](https://github.com/Berufskolleg-Geldern)
 
@@ -39,8 +38,5 @@
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"><h3 align="center">Statistics</h3>
 <div align="center">
 <a href="https://github.com/EinsLucaaa">
-<img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=EinsLucaaa&theme=discord_old_blurple" height="180em" />
-<img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=EinsLucaaa&theme=2077" height="180em" />
-<img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=EinsLucaaa&theme=2077" height="180em" />
-<img align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=EinsLucaaa&theme=2077" height="180em" />
+<p><img align="center" height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=EinsLucaaa&theme=discord-old-blurple" alt="EinsLucaaa" /></p>
 </div>
