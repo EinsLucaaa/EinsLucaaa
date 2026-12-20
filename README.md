@@ -38,10 +38,10 @@ Geldern, North Rhine-Westphalia, Germany
 
 ### Activity
 
-<img src="https://gh-charts.vercel.app/api/activity?user=EinsLucaaa" alt="Contribution heatmap for the last 12 months" width="100%">
-<img src="https://gh-charts.vercel.app/api/overview?user=EinsLucaaa" alt="GitHub overview" width="100%">
-<img src="https://gh-charts.vercel.app/api/streak?user=EinsLucaaa" alt="Contribution streak" width="100%">
-<img src="https://gh-charts.vercel.app/api/languages?user=EinsLucaaa" alt="Most used languages" width="100%">
+<img src="https://gh-charts.vercel.app/api/activity?user=EinsLucaaa&v=2" alt="Contribution heatmap for the last 12 months" width="100%">
+<img src="https://gh-charts.vercel.app/api/overview?user=EinsLucaaa&v=2" alt="GitHub overview" width="100%">
+<img src="https://gh-charts.vercel.app/api/streak?user=EinsLucaaa&v=2" alt="Contribution streak" width="100%">
+<img src="https://gh-charts.vercel.app/api/languages?user=EinsLucaaa&v=2" alt="Most used languages" width="100%">
 
 ### Awards
 
