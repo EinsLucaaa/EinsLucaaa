@@ -1,92 +1,72 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=240&section=header&color=0:0D47A1,100:1976D2&text=Luca&fontColor=ffffff&fontSize=52&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20•%20Java%20•%20Spring%20•%20React&descAlignY=58"/>
-</p>
+<img src="banner.png" alt="Luca Arians" width="100%">
 
-<h1 align="center">
-  Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30"> I'm Luca
-</h1>
+Computer science student at **Hochschule Niederrhein** and software developer at **Prime Codes**.<br>
+Geldern, North Rhine-Westphalia, Germany
 
-<p align="center">
-  Full Stack Developer from Germany 🇩🇪
-</p>
+<a href="https://github.com/EinsLucaaa"><img src="assets/pills-contact.png" alt="Email, LinkedIn, GitHub, X" width="100%"></a>
 
-<p align="center">
-  Passionate about building scalable backend systems, modern web applications and open-source software.
-</p>
+&nbsp;
 
-<p align="center">
-  <a href="mailto:kontakt@lucaaa.dev">
-    <img src="https://img.shields.io/badge/Email-kontakt@lucaaa.dev-1976D2?style=for-the-badge&logo=maildotru&logoColor=white"/>
-  </a>
-  <a href="https://github.com/EinsLucaaa">
-    <img src="https://img.shields.io/badge/GitHub-EinsLucaaa-24292F?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://twitter.com/EinsLucaaa">
-    <img src="https://img.shields.io/badge/X-@EinsLucaaa-000000?style=for-the-badge&logo=x&logoColor=white"/>
-  </a>
-</p>
+### Focus
 
-<br>
+<img src="assets/pills-focus.png" alt="TypeScript, Next.js, Kotlin, Java, Swift" width="100%">
 
-## 🚀 About
+&nbsp;
 
-- 💻 Full Stack Developer with a strong focus on Java & Kotlin
-- ⚙️ Building scalable backend systems with Spring Boot
-- 🌐 Creating modern web applications with React & TypeScript
-- 🐳 Working with Docker, PostgreSQL, MongoDB & Redis
-- 🌱 Currently exploring Kubernetes and Cloud technologies
-- 🤝 Always open to interesting projects and collaborations
+### Experience
 
-<br>
+<table>
+  <tr>
+    <td width="200"><img src="assets/logo-primecodes.png" alt="Prime Codes" width="200"></td>
+    <td><b>Software Developer</b>, Prime Codes GmbH<br>Sep 2025 - Present, part-time, remote</td>
+  </tr>
+  <tr>
+    <td width="200"><img src="assets/logo-hsnr.png" alt="Hochschule Niederrhein" width="200"></td>
+    <td><b>B.Sc. Computer Science</b>, Hochschule Niederrhein<br>Sep 2026 - Sep 2029</td>
+  </tr>
+  <tr>
+    <td width="200"><img src="assets/logo-bk.png" alt="Berufskolleg Geldern" width="200"></td>
+    <td><b>Abitur, grade 1.6</b>, Berufskolleg Geldern des Kreises Kleve<br>Aug 2023 - Jun 2026</td>
+  </tr>
+</table>
 
-## 🛠️ Tech Stack
+&nbsp;
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,react,ts,python,cs,kotlin,tailwind,postgres,mongodb,redis,rabbitmq,docker,git,github,linux,idea,vscode&perline=9"/>
-</p>
+### Stack
 
-<br>
+<img src="assets/pills-web.png" alt="Web: TypeScript, React, Next.js, Tailwind CSS, shadcn/ui, Vite" width="100%">
+<img src="assets/pills-backend.png" alt="Backend: Kotlin, Java, Spring Boot, PostgreSQL, MongoDB, Redis, RabbitMQ" width="100%">
+<img src="assets/pills-native.png" alt="Native: Rust, Tauri, Swift" width="100%">
+<img src="assets/pills-ops.png" alt="Ops: Docker, Linux, Git, GitHub Actions, Vercel, Prometheus, Grafana" width="100%">
 
-## 📊 GitHub Stats
+&nbsp;
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=EinsLucaaa&theme=github-dark-blue&hide_border=true"/>
-</p>
+### Activity
 
-<br>
+<img src="https://gh-charts.vercel.app/api/activity?user=EinsLucaaa" alt="Contribution heatmap for the last 12 months" width="100%">
+<img src="https://gh-charts.vercel.app/api/overview?user=EinsLucaaa" alt="GitHub overview" width="100%">
+<img src="https://gh-charts.vercel.app/api/streak?user=EinsLucaaa" alt="Contribution streak" width="100%">
+<img src="https://gh-charts.vercel.app/api/languages?user=EinsLucaaa" alt="Most used languages" width="100%">
 
-## 📈 Contribution Activity
+<sub>Charts are rendered live by <a href="https://gh-charts.vercel.app">gh-charts</a>.</sub>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=EinsLucaaa&theme=github-dark&hide_border=true"/>
-</p>
+&nbsp;
 
-<br>
+### Awards
 
-## 💭 Beyond Coding
+<table>
+  <tr>
+    <td width="200"><img src="assets/logo-geldern.png" alt="Stadt Geldern" width="200"></td>
+    <td><b>Nachhaltigkeitspreis der Stadt Geldern</b>, Dec 2025<br>For Rideify, the carpooling app built at Berufskolleg Geldern. <a href="https://www.geldern.de/rathaus-aktuelles/aktuelles/schueler-app-rideify-und-die-reparierbar-mit-gelderner">Article</a></td>
+  </tr>
+  <tr>
+    <td width="200"><img src="assets/logo-kreis.png" alt="Kreis Kleve" width="200"></td>
+    <td><b>Klimaschutzpreis 2024 des Kreises Kleve</b>, Sep 2025<br>For co-developing Rideify, which makes forming carpools simple and reliable. <a href="https://www.kreis-kleve.de/kreis-kleve-zeichnet-wertvolle-projekte-mit-dem-klimaschutzpreis-aus">Article</a></td>
+  </tr>
+</table>
 
-```text
-☕ Coffee keeps the code compiling.
+&nbsp;
 
-🌙 Peak productivity starts after sunset.
+### Side project
 
-🚀 I enjoy turning ideas into real software.
-
-💡 Always learning something new.
-```
-
-<br>
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=github_dark"/>
-</p>
-
-<br>
-
-<p align="center">
-  Thanks for stopping by 👋
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:1976D2,100:0D47A1"/>
-</p>
+**[Moodle Sync](https://github.com/EinsLucaaa/moodle-sync)**: desktop app that indexes your Moodle courses and downloads the files you pick into a clean folder structure. Tauri, Rust, React.
