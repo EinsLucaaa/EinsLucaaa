@@ -56,6 +56,10 @@ Geldern, North Rhine-Westphalia, Germany
   </tr>
 </table>
 
-### Side project
+### Side projects
 
 **[Moodle Sync](https://github.com/EinsLucaaa/moodle-sync)**: desktop app that indexes your Moodle courses and downloads the files you pick into a clean folder structure. Tauri, Rust, React.
+
+**Tag der Ausbildung check-in export** ([app](https://apps.apple.com/de/app/tag-der-ausbildung-neu/id6502961276)): companion web tool for the Tag der Ausbildung app of Berufskolleg Geldern. Staff enter a class and get an Excel sheet with every student's attendance and time on site. Next.js, TypeScript, Tailwind.
+
+**BK-XMAS admin dashboard** ([app](https://apps.apple.com/de/app/bk-xmas/id6670342420)): admin dashboard for the Advent calendar app of Berufskolleg Geldern, listing giveaways with sponsors and participant counts. Next.js, shadcn/ui.
