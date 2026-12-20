@@ -56,10 +56,22 @@ Geldern, North Rhine-Westphalia, Germany
   </tr>
 </table>
 
+### Projects
+
+<img src="assets/icon-primeblocks.png" alt="" width="26"> **[PrimeBlocks](https://apps.apple.com/de/app/primeblocks/id6753765325)**: the official app of the PrimeBlocks community with more than 20,000 downloads. Account sync, friends and chat, daily rewards, shop with cashback and one-tap connect. Co-created at Prime Codes, iOS.
+
+<a href="https://apps.apple.com/de/app/primeblocks/id6753765325"><img src="assets/strip-primeblocks.png" alt="Screens of the PrimeBlocks app" width="700"></a>
+
+**Rideify** (discontinued): a free, closed carpooling system for schools and organizations with map-based trips and personal CO2 statistics. Co-developed at Berufskolleg Geldern. First place at the Nachhaltigkeitspreis der Stadt Geldern and the Klimaschutzpreis 2024 des Kreises Kleve.
+
+<img src="assets/icon-tda.png" alt="" width="26"> **[Tag der Ausbildung](https://apps.apple.com/de/app/tag-der-ausbildung-neu/id6502961276)**: the official app for the career-orientation day of Berufskolleg Geldern. Browse all exhibitors, get a 3D route to each company and collect trophies for making contacts. Co-built with fellow students, iOS and Android.
+
+<a href="https://apps.apple.com/de/app/tag-der-ausbildung-neu/id6502961276"><img src="assets/strip-tda.png" alt="Screens of the Tag der Ausbildung app" width="700"></a>
+
+<img src="assets/icon-xmas.png" alt="" width="26"> **[BK-XMAS](https://apps.apple.com/de/app/bk-xmas/id6670342420)**: an interactive Advent calendar with a learning question behind each of 24 doors. Answer, collect candy canes and join sponsor giveaways. Co-built with fellow students, iOS and Android.
+
+<a href="https://apps.apple.com/de/app/bk-xmas/id6670342420"><img src="assets/strip-xmas.png" alt="Screens of the BK-XMAS app" width="700"></a>
+
 ### Side projects
 
 **[Moodle Sync](https://github.com/EinsLucaaa/moodle-sync)**: desktop app that indexes your Moodle courses and downloads the files you pick into a clean folder structure. Tauri, Rust, React.
-
-**Tag der Ausbildung check-in export** ([app](https://apps.apple.com/de/app/tag-der-ausbildung-neu/id6502961276)): companion web tool for the Tag der Ausbildung app of Berufskolleg Geldern. Staff enter a class and get an Excel sheet with every student's attendance and time on site. Next.js, TypeScript, Tailwind.
-
-**BK-XMAS admin dashboard** ([app](https://apps.apple.com/de/app/bk-xmas/id6670342420)): admin dashboard for the Advent calendar app of Berufskolleg Geldern, listing giveaways with sponsors and participant counts. Next.js, shadcn/ui.
