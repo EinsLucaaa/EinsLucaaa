@@ -48,31 +48,23 @@ Geldern, North Rhine-Westphalia, Germany
 <table>
   <tr>
     <td width="130"><img src="assets/logo-geldern.png" alt="Stadt Geldern" width="110"></td>
-    <td><b>Nachhaltigkeitspreis der Stadt Geldern</b>, Dec 2025<br>For Rideify, the carpooling app built at Berufskolleg Geldern. <a href="https://www.geldern.de/rathaus-aktuelles/aktuelles/schueler-app-rideify-und-die-reparierbar-mit-gelderner">Article</a></td>
+    <td><b>Nachhaltigkeitspreis der Stadt Geldern</b>, Dec 2025<br>For Rideify, <a href="https://www.geldern.de/rathaus-aktuelles/aktuelles/schueler-app-rideify-und-die-reparierbar-mit-gelderner">Article</a></td>
   </tr>
   <tr>
     <td width="130"><img src="assets/logo-kreis.png" alt="Kreis Kleve" width="110"></td>
-    <td><b>Klimaschutzpreis 2024 des Kreises Kleve</b>, Sep 2025<br>For co-developing Rideify, which makes forming carpools simple and reliable. <a href="https://www.kreis-kleve.de/kreis-kleve-zeichnet-wertvolle-projekte-mit-dem-klimaschutzpreis-aus">Article</a></td>
+    <td><b>Klimaschutzpreis 2024 des Kreises Kleve</b>, Sep 2025<br>For Rideify, <a href="https://www.kreis-kleve.de/kreis-kleve-zeichnet-wertvolle-projekte-mit-dem-klimaschutzpreis-aus">Article</a></td>
   </tr>
 </table>
 
 ### Projects
 
-<img src="assets/icon-primeblocks.png" alt="" width="26"> **[PrimeBlocks](https://apps.apple.com/de/app/primeblocks/id6753765325)**: the official app of the PrimeBlocks community with more than 20,000 downloads. Account sync, friends and chat, daily rewards, shop with cashback and one-tap connect. Co-created at Prime Codes, for iPhone, iPad, Apple Watch and Android. React Native app, Kotlin and Spring Boot backend.
+<img src="assets/icon-tda.png" alt="" width="26"> **[Tag der Ausbildung](https://apps.apple.com/de/app/tag-der-ausbildung-neu/id6502961276)** _2024 - Present_: official app of the career day at Berufskolleg Geldern, with a 3D route to every company. Co-built, iOS and Android.
 
-<a href="https://apps.apple.com/de/app/primeblocks/id6753765325"><img src="assets/strip-primeblocks.png" alt="Screens of the PrimeBlocks app" width="700"></a>
+<img src="assets/icon-server.png" alt="" width="26"> **[PrimeBlocks](https://apps.apple.com/de/app/primeblocks/id6753765325)** _Sep 2025 - Present_: co-created the app (iOS, iPadOS, Apple Watch, Android, 20,000+ downloads) and built its backend, dashboards, team panel, analytics, platform, website and server plugins.
 
-<img src="assets/icon-server.png" alt="" width="26"> **[PrimeBlocks Server](https://wiki.primeblocks.net)**: a German-speaking CityBuild server for Minecraft Java and Bedrock, online since 2023. Protected plots, player shops, auctions, jobs and custom systems like fishing, minions and clans, all without mods. Part of my work at Prime Codes since 2025.
+<img src="assets/icon-xmas.png" alt="" width="26"> **[BK-XMAS](https://apps.apple.com/de/app/bk-xmas/id6670342420)** _2024 - Present_: Advent calendar app for Berufskolleg Geldern. Co-built, iOS and Android.
 
-<img src="assets/icon-rideify.png" alt="" width="26"> **Rideify** (discontinued): a free, closed carpooling system for schools and organizations with map-based trips and personal CO2 statistics. Co-developed at Berufskolleg Geldern, for iOS and Android. React Native app, Kotlin, Spring Boot and MongoDB backend. First place at the Nachhaltigkeitspreis der Stadt Geldern and the Klimaschutzpreis 2024 des Kreises Kleve.
-
-<img src="assets/icon-tda.png" alt="" width="26"> **[Tag der Ausbildung](https://apps.apple.com/de/app/tag-der-ausbildung-neu/id6502961276)**: the official app for the career-orientation day of Berufskolleg Geldern. Browse all exhibitors, get a 3D route to each company and collect trophies for making contacts. Co-built with fellow students, iOS and Android. React Native app, Java, Spring Boot and MongoDB backend.
-
-<a href="https://apps.apple.com/de/app/tag-der-ausbildung-neu/id6502961276"><img src="assets/strip-tda.png" alt="Screens of the Tag der Ausbildung app" width="700"></a>
-
-<img src="assets/icon-xmas.png" alt="" width="26"> **[BK-XMAS](https://apps.apple.com/de/app/bk-xmas/id6670342420)**: an interactive Advent calendar with a learning question behind each of 24 doors. Answer, collect candy canes and join sponsor giveaways. Co-built with fellow students, iOS and Android. React Native app, Kotlin, Spring Boot and MongoDB backend.
-
-<a href="https://apps.apple.com/de/app/bk-xmas/id6670342420"><img src="assets/strip-xmas.png" alt="Screens of the BK-XMAS app" width="700"></a>
+<img src="assets/icon-rideify.png" alt="" width="26"> **Rideify** _2024 - 2025_: free carpooling app for schools, now discontinued. Co-developed, award-winning.
 
 ### Side projects
 
