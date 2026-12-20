@@ -40,8 +40,6 @@ Geldern, North Rhine-Westphalia, Germany
 <img src="https://gh-charts.vercel.app/api/streak?user=EinsLucaaa" alt="Contribution streak" width="100%">
 <img src="https://gh-charts.vercel.app/api/languages?user=EinsLucaaa" alt="Most used languages" width="100%">
 
-<sub>Charts are rendered live by <a href="https://gh-charts.vercel.app">gh-charts</a>.</sub>
-
 ### Awards
 
 <table>
