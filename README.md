@@ -3,7 +3,10 @@
 Computer science student at **Hochschule Niederrhein** and software developer at **Prime Codes**.<br>
 Geldern, North Rhine-Westphalia, Germany
 
-<a href="https://github.com/EinsLucaaa"><img src="assets/pills-contact.png" alt="Email, LinkedIn, GitHub, X" width="100%"></a>
+<a href="mailto:kontakt@lucaaa.dev"><img src="assets/pill-email.png" alt="Email" height="30"></a>
+<a href="https://www.linkedin.com/in/luca-arians/"><img src="assets/pill-linkedin.png" alt="LinkedIn" height="30"></a>
+<a href="https://github.com/EinsLucaaa"><img src="assets/pill-github.png" alt="GitHub" height="30"></a>
+<a href="https://twitter.com/EinsLucaaa"><img src="assets/pill-x.png" alt="X" height="30"></a>
 
 ### Focus
 
